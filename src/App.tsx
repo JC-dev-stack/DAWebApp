@@ -7,18 +7,38 @@ function App() {
 
     return (
         <main className={styles.main}>
-            {/* NOTE: Mother's Day promotional ad campaign. To be removed after Mother's Day. */}
             {showModal && (
                 <div className={styles.modalOverlay} onClick={() => setShowModal(false)}>
-                    <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
-                        <button className={styles.closeButton} onClick={() => setShowModal(false)}>
+                    <div
+                        className={styles.modalContent}
+                        onClick={(e) => e.stopPropagation()}
+                        role="dialog"
+                        aria-modal="true"
+                        aria-labelledby="navidad-modal-title"
+                    >
+                        <button
+                            className={styles.closeButton}
+                            onClick={() => setShowModal(false)}
+                            aria-label="Cerrar"
+                        >
                             &times;
                         </button>
-                        <img 
-                            src="/pack_mama.jpeg" 
-                            alt="Promoción Especial" 
-                            className={styles.modalImage} 
+                        <img
+                            src="/pack_navidad.webp"
+                            alt="Pack Navideño: panceta o bondiola, tamales, humitas y arroz árabe"
+                            className={styles.modalImage}
                         />
+                        <p id="navidad-modal-title" className={styles.modalCopy}>
+                            Packs navideños para tu mesa.
+                        </p>
+                        <a
+                            className={styles.modalCta}
+                            href="/Navidad_2026.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver Especiales de Navidad
+                        </a>
                     </div>
                 </div>
             )}
