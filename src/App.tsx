@@ -1,48 +1,9 @@
-import { useState } from 'react'
 import LinkButton from './components/LinkButton'
 import styles from './App.module.css'
 
 function App() {
-    const [showModal, setShowModal] = useState(true);
-
     return (
         <main className={styles.main}>
-            {showModal && (
-                <div className={styles.modalOverlay} onClick={() => setShowModal(false)}>
-                    <div
-                        className={styles.modalContent}
-                        onClick={(e) => e.stopPropagation()}
-                        role="dialog"
-                        aria-modal="true"
-                        aria-labelledby="navidad-modal-title"
-                    >
-                        <button
-                            className={styles.closeButton}
-                            onClick={() => setShowModal(false)}
-                            aria-label="Cerrar"
-                        >
-                            &times;
-                        </button>
-                        <img
-                            src="/pack_navidad.webp"
-                            alt="Pack Navideño: panceta o bondiola, tamales, humitas y arroz árabe"
-                            className={styles.modalImage}
-                        />
-                        <p id="navidad-modal-title" className={styles.modalCopy}>
-                            Packs navideños para tu mesa.
-                        </p>
-                        <a
-                            className={styles.modalCta}
-                            href="/Navidad_2026.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Ver Especiales de Navidad
-                        </a>
-                    </div>
-                </div>
-            )}
-
             <div className="container">
                 {/* Header */}
                 <header className={styles.header}>
