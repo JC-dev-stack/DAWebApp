@@ -37,15 +37,19 @@ function App() {
                 <div className={styles.grid}>
                     <LinkButton
                         id="menu"
-                        href="/D&A_CartaMenu.pdf"
+                        href="/CartaMenu_2026.pdf"
                         label="Ver Carta"
                         variant="primary"
                         icon="menu"
                     />
 
-
-
-
+                    <LinkButton
+                        id="christmas"
+                        href="/Navidad_2026.pdf"
+                        label="Especiales de Navidad"
+                        variant="primary"
+                        icon="tree"
+                    />
 
                     <LinkButton
                         id="horneado"
