@@ -41,9 +41,15 @@ a {
 }
 
 /* Utilities */
+#root {
+    max-width: 100%;
+    min-width: 0;
+}
+
 .container {
     width: 100%;
     max-width: 420px;
+    min-width: 0;
     padding: 3rem 1.5rem;
     display: flex;
     flex-direction: column;
