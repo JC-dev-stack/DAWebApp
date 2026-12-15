@@ -1,3 +1,4 @@
+import HolidayHours from './components/HolidayHours'
 import LinkButton from './components/LinkButton'
 import styles from './App.module.css'
 
@@ -56,6 +57,8 @@ function App() {
                         icon="location"
                     />
                 </div>
+
+                <HolidayHours />
             </div>
         </main>
     )
