@@ -4,40 +4,12 @@
     border-top: 1px solid var(--color-border);
 }
 
-.button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
+.trigger {
     margin-top: 1rem;
-    padding: 1.25rem 1.5rem;
-    border-radius: 8px;
-    border: 1.5px solid #a84b20;
-    background-color: #c45c2a;
-    color: #f3ead7;
-    font-family: var(--font-body);
-    font-size: 1rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-    line-height: 1.2;
-    text-align: center;
+    font: inherit;
+    text-align: left;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.button:hover {
-    background-color: #a84b20;
-    transform: translateY(-1px);
-    box-shadow: var(--shadow-subtle);
-}
-
-.button:active {
-    transform: translateY(0);
-}
-
-.button:focus-visible {
-    outline: 3px solid #1a1612;
-    outline-offset: 3px;
+    appearance: none;
 }
 
 .backdrop {
@@ -117,9 +89,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .button,
     .dialog {
-        transition: none;
         animation: none;
     }
 }
