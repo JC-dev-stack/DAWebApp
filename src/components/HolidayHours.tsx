@@ -1,6 +1,8 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { isHolidayScheduleVisible } from '../holidaySchedule'
+import { ClockIcon } from './icons'
+import linkStyles from './LinkButton.module.css'
 import styles from './HolidayHours.module.css'
 
 const POSTER_SRC = '/horario-fiestas-2026.png'
@@ -71,14 +73,17 @@ export default function HolidayHours() {
             <button
                 ref={triggerRef}
                 type="button"
-                className={styles.button}
+                className={`${linkStyles.button} ${linkStyles.primary} ${styles.trigger}`}
                 aria-label="Ver horario de fiestas"
                 aria-haspopup="dialog"
                 aria-expanded={open}
                 aria-controls={dialogId}
                 onClick={() => setOpen(true)}
             >
-                🕒 Ver horario de fiestas
+                <ClockIcon className={linkStyles.icon} />
+                <div className={linkStyles.content}>
+                    <span className={linkStyles.label}>Ver horario de fiestas</span>
+                </div>
             </button>
             {open && createPortal(
                 <div className={styles.backdrop} onClick={() => setOpen(false)}>
