@@ -7,7 +7,7 @@ import styles from './HolidayHours.module.css'
 
 const POSTER_SRC = '/horario-fiestas-2026.png'
 const POSTER_ALT =
-    'Horario de fiestas: 22, 23 y 24 dic horario regular 8:00 am a 7:30 pm; 25 y 26 dic cerrado; 27 al 31 dic 7:00 am a 3:00 pm; 1 al 8 ene vacaciones; desde el 9 de enero horario regular.'
+    'Horario de fiestas: 22, 23 y 24 de diciembre: horario regular 8:00 am a 7:30 pm; 25 y 26 de diciembre: cerrado; 27, 29 y 31 de diciembre: 7:00 am a 3:00 pm; 28 y 30 de diciembre: 8:00 am a 7:30 pm; 1 al 8 de enero: vacaciones; desde el 9 de enero: horario regular.'
 
 export default function HolidayHours() {
     const [visible] = useState(() => isHolidayScheduleVisible())
