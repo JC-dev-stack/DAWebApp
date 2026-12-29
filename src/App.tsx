@@ -59,6 +59,10 @@ function App() {
                 </div>
 
                 <HolidayHours />
+
+                <p className={styles.privacy}>
+                    <a href="/privacidad">Política de privacidad</a>
+                </p>
             </div>
         </main>
     )

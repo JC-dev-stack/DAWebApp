@@ -26,3 +26,22 @@
     gap: 1rem;
     width: 100%;
 }
+
+.privacy {
+    margin: 0;
+    text-align: center;
+}
+
+.privacy a {
+    color: #9A9A9A;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.privacy a:hover,
+.privacy a:focus-visible {
+    color: var(--color-text-light);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
